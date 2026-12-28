@@ -1,0 +1,9 @@
+{
+  "Authors": "Authors include Marc",
+  "Version": "00000000-0000-0000-0000-000000000000",
+  "ComponentId": {
+    "Guid": "8b8a3bb2-9071-4f3c-baad-b1cadee2bbe9",
+    "Name": "GamePatch"
+  },
+  "Description": "New description"
+}

@@ -1,0 +1,10 @@
+{
+  "_comments": "Changes Spawning.",
+  "name": "GamePatch",
+  "version": "1.0.0",
+  "gameversion": "4.2.3.0",
+  "depends": [],
+  "conflicts": [],
+  "filename": "0Harmony.dll,GamePatches.dll",
+  "workshop_id": 666666667
+}

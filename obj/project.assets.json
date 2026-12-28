@@ -1,7 +1,7 @@
 {
-  "version": 3,
+  "version": 4,
   "targets": {
-    ".NETFramework,Version=v4.6.2": {
+    "net462": {
       "Microsoft.NETFramework.ReferenceAssemblies/1.0.3": {
         "type": "package",
         "dependencies": {
@@ -357,7 +357,7 @@
     }
   },
   "projectFileDependencyGroups": {
-    ".NETFramework,Version=v4.6.2": [
+    "net462": [
       "Microsoft.NETFramework.ReferenceAssemblies >= 1.0.3"
     ]
   },
@@ -368,11 +368,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Admin\\Documents\\From The Depths\\Mods\\GamePatches\\GamePatches\\GamePatches.csproj",
+      "projectUniqueName": "C:\\source\\repos\\Gamepatches\\GamePatches.csproj",
       "projectName": "GamePatches",
-      "projectPath": "C:\\Users\\Admin\\Documents\\From The Depths\\Mods\\GamePatches\\GamePatches\\GamePatches.csproj",
+      "projectPath": "C:\\source\\repos\\Gamepatches\\GamePatches.csproj",
       "packagesPath": "C:\\Users\\Admin\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Admin\\Documents\\From The Depths\\Mods\\GamePatches\\GamePatches\\obj\\",
+      "outputPath": "C:\\source\\repos\\Gamepatches\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -392,6 +392,7 @@
       },
       "frameworks": {
         "net462": {
+          "framework": "net462",
           "targetAlias": "net462",
           "projectReferences": {}
         }
@@ -406,10 +407,11 @@
         "auditLevel": "low",
         "auditMode": "direct"
       },
-      "SdkAnalysisLevel": "10.0.200"
+      "SdkAnalysisLevel": "11.0.100"
     },
     "frameworks": {
       "net462": {
+        "framework": "net462",
         "targetAlias": "net462",
         "dependencies": {
           "Microsoft.NETFramework.ReferenceAssemblies": {
@@ -419,7 +421,7 @@
             "autoReferenced": true
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.200\\RuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\11.0.101\\RuntimeIdentifierGraph.json"
       }
     }
   }

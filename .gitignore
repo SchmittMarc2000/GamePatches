@@ -1,0 +1,6 @@
+bin/
+obj/
+.vs/
+Decompiled/
+*.user
+*.suo
